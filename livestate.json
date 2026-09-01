@@ -5,12 +5,12 @@
         "color": "B00020",
         "x2": "true",
         "key": "1424",
-        "name": "LSRP | 01",
-        "firstname": "LSRP | 01",
+        "name": "LSRP",
+        "firstname": "LSRP",
         "secondname": "",
         "url": "lsrp.blackrussia.online",
-        "ip": "ger-game-01.centnodes.net",
-        "port": "40000"
+        "ip": "188.127.241.74",
+        "port": "4031"
 
     }
 ]
